@@ -149,7 +149,7 @@ The engine inscribed on chain is commit `206545a` of this repository, `engine.mj
 **To operate commercially:** the LUX Runtime licence, through designledger.co.
 **To certify:** apply through time.foundation.
 
-Boot file for any agent working here: `POLARIS.md`. The law it points at: `Production/polaris/RULINGS.md`.
+Boot file for any agent working here: `POLARIS.md`. The law it points at: `Production/polaris-ai/RULINGS.md`.
 
 ---
 
