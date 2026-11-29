@@ -34,7 +34,7 @@ Read this before touching anything in this repository. It is the boot file of th
 ## Authority chain
 
 1. `Production/polaris-ai/RULINGS.md`, then `Production/polaris-ai/AGENT_CONTRACT.md`. Binding. The ubiquitous set, the organs, the harness and the vocabulary are declared there once and restated nowhere, this file included. `Production/polaris-ai/AUTHORING_RULES.md` governs authorship: sole author, no stamp, no attribution, on any surface.
-2. The corpus of record: `Production/0_core-corpus/CTPIP_CORPUS_D1.md`, Corpus D1, DOI 10.5281/zenodo.21950371. Its pin is never typed: `python3 0_core-corpus/build/pin.py` prints it, `python3 0_core-corpus/build/verify.py corpus` checks it. Where anything in this repository disagrees with the corpus, the corpus wins.
+2. The corpus of record: `Production/0_core-corpus/CTPIP_CORPUS_D1.md`, Corpus D1, DOI 10.5281/zenodo.24574846. Its pin is never typed: `python3 0_core-corpus/build/pin.py` prints it, `python3 0_core-corpus/build/verify.py corpus` checks it. Where anything in this repository disagrees with the corpus, the corpus wins.
 3. This file.
 4. The repository's own documents, named below.
 
