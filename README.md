@@ -39,7 +39,7 @@ The repo doesn't just implement the protocol. It *is* the protocol.
 ```
 ┌─────────────────────────────────────────────────────┐
 │                                                     │
-│  son-console (open · CC BY-NC 4.0)                  │
+│  son-console (open · CC BY-NC-ND 4.0)               │
 │  ├── engine.mjs         The canonical engine        │
 │  ├── lib/               Re-exports, display helpers │
 │  ├── guardian-gates.mjs  Five Guardian Gates         │
@@ -155,7 +155,7 @@ Boot file for any agent working here: `POLARIS.md`. The law it points at: `Produ
 
 ## License
 
-**son-console** is licensed under CC BY-NC 4.0, non-commercial use with attribution.
+**son-console** is licensed under CC BY-NC-ND 4.0, non-commercial use with attribution.
 
 
 **LUX Runtime** commercial deployment requires a separate license from Design Ledger.

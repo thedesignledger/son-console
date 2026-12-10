@@ -54,7 +54,7 @@
           
           meta = with pkgs.lib; {
             description = "CTP/IP Son Console Engine - Canonical Genesis ΔΣ₀Γ";
-            license = licenses.unfree; # CC-BY-NC 4.0 + Commercial via Design Ledger
+            license = licenses.unfree; # CC BY-NC-ND 4.0 + Commercial via Design Ledger
             platforms = platforms.all;
           };
         };

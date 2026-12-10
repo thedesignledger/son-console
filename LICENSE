@@ -1,11 +1,11 @@
-CC BY-NC 4.0
+CC BY-NC-ND 4.0
 
 Copyright (c) 2026 The Time Foundation & Design Ledger PTY LTD
 Author: [E.L] ΔΣ₀Γ,CTP/IP Architect
 
 TERMS
 
-Non-commercial use permitted with attribution.
+Non-commercial use permitted with attribution, no derivatives.
 Commercial runtime deployment requires separate license from Design Ledger PTY LTD.
 
 COMMERCIAL LICENSING
@@ -16,8 +16,8 @@ are freely available for inspection, research, education, and non-commercial use
 
 Commercial deployment of CTP/IP, including but not limited to operating the LUX
 Runtime, integrating the seal pipeline into products or services, issuing ZK-TSL
-certificates, collecting fees via the CVF engine, or offering DGENCY certification
-- requires a commercial license from Design Ledger PTY LTD.
+certificates, collecting fees via the CVF engine, or offering DGENCY certification,
+requires a commercial license from Design Ledger PTY LTD.
 
 To license: contact@designledger.co
 Runtime: https://designledger.co
