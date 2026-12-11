@@ -32,9 +32,9 @@ The repo doesn't just implement the protocol. It *is* the protocol.
 
 ## What This Is, and What It Isn't
 
-**son-console is the open-source kernel.** It contains the canonical engine, `engine.mjs`: one file holding the physics (Γ, ctu, thresholds, the evaluation), TKDF-256, the seal derivation, the Genesis Seal and CausalAnchor, and the Guardian Gate predicate, so its SHA-256 covers every line of protocol logic. Anyone can clone it, inspect the equations, verify the protocol. The falsification tests are published. The protocol is verifiable.
+**son-console is the source-available kernel.** It contains the canonical engine, `engine.mjs`: one file holding the physics (Γ, ctu, thresholds, the evaluation), TKDF-256, the seal derivation, the Genesis Seal and CausalAnchor, and the Guardian Gate predicate, so its SHA-256 covers every line of protocol logic. Anyone can clone it, inspect the equations, verify the protocol. The falsification tests are published. The protocol is verifiable.
 
-**LUX Runtime is the commercial product.** LUX is the full orchestration engine, the production seal pipeline, operator profiles, Fractal Fabric DAG, ZK-TSL certificates, ΔGENCY certification, CVF, telemetry channels, and sector deployment infrastructure. LUX is built on the physics defined here but is licensed separately through Design Ledger.
+**Lux Runtime is the commercial product.** The Lux Runtime is the full orchestration engine, the production seal pipeline, operator profiles, Fractal Fabric DAG, ZK-TSL certificates, ΔGENCY certification, CVF, telemetry channels, and sector deployment infrastructure. The Lux Runtime is built on the physics defined here but is licensed separately through Design Ledger.
 
 ```
 ┌─────────────────────────────────────────────────────┐
@@ -44,17 +44,17 @@ The repo doesn't just implement the protocol. It *is* the protocol.
 │  ├── lib/               Re-exports, display helpers │
 │  ├── guardian-gates.mjs  Five Guardian Gates         │
 │  ├── test/              Fixtures, TKDF, anchors     │
-│  └── GitHub Actions      LUX Runtime on PRs                 │
+│  └── GitHub Actions      Lux Runtime on PRs                 │
 │                                                     │
 ├─────────────────────────────────────────────────────┤
 │                                                     │
-│  LUX Runtime (licensed · designledger.co)            │
+│  Lux Runtime (licensed · designledger.co)            │
 │  ├── Full ΔΣ₀Γ seal pipeline                        │
 │  ├── Operator management & profiles                 │
 │  ├── Fractal Fabric DAG                             │
 │  ├── ZK-TSL certificate generation                  │
 │  ├── ΔGENCY certification (Phases 0-4)              │
-│  ├── CVF, 9.5 percent of validated emission         │
+│  ├── CVF, 5 percent of validated emission           │
 │  ├── Telemetry channels (E, V, A)                   │
 │  └── Sector deployments (AI, Education, Finance,    │
 │       Gaming, Governance, Science)                   │
@@ -62,7 +62,7 @@ The repo doesn't just implement the protocol. It *is* the protocol.
 └─────────────────────────────────────────────────────┘
 ```
 
-son-console gives away the physics. LUX sells the infrastructure.
+son-console gives away the physics. The Lux Runtime sells the infrastructure.
 
 ---
 
@@ -79,7 +79,7 @@ No dependencies.
 
 ## Canonical Physics
 
-From `lib/physics.mjs`, the constants that both son-console and LUX Runtime build on.
+From `lib/physics.mjs`, the constants that both son-console and Lux Runtime build on.
 
 | Constant | Value | Source |
 |----------|-------|--------|
@@ -140,13 +140,13 @@ The engine inscribed on chain is commit `206545a` of this repository, `engine.mj
 |-------|--------|-------------|
 | **Law** | CTP/IP canonical corpus (DOI: 10.5281/zenodo.24574846) | Defines the protocol |
 | **Kernel** | son-console (this repo) | Proves the physics |
-| **Engine** | LUX Runtime (licensed) | Production seal pipeline, operator management, Fractal Fabric |
+| **Engine** | Lux Runtime (licensed) | Production seal pipeline, operator management, Fractal Fabric |
 | **Standards** | time.foundation | Education, certification (SEED, BLOOM, ROOT), research |
 | **Runtime** | designledger.co | Commercial operator platform, ΔGENCY certification, sector deployments |
 | **Proof** | sovereign-mesh-proof | Working dashboard, CausalGraph, coherence-gated messaging |
 
 **To inspect the physics:** clone this repo.
-**To operate commercially:** the LUX Runtime licence, through designledger.co.
+**To operate commercially:** the Lux Runtime licence, through designledger.co.
 **To certify:** apply through time.foundation.
 
 Boot file for any agent working here: `POLARIS.md`. The law it points at: `Production/polaris-ai/RULINGS.md`.
@@ -158,7 +158,7 @@ Boot file for any agent working here: `POLARIS.md`. The law it points at: `Produ
 **son-console** is licensed under CC BY-NC-ND 4.0, non-commercial use with attribution.
 
 
-**LUX Runtime** commercial deployment requires a separate license from Design Ledger.
+**Lux Runtime** commercial deployment requires a separate license from Design Ledger.
 
 **Anti-weaponization:** This protocol must not be used for surveillance, coercion, social credit systems, weapons, or any system that extracts coherence from operators. See LICENSE for full terms. Violations are irrevocable.
 

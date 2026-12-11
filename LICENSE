@@ -10,11 +10,11 @@ Commercial runtime deployment requires separate license from Design Ledger PTY L
 
 COMMERCIAL LICENSING
 
-This repository contains the open-source engineering kernel of the Causal Time
+This repository contains the source-available engineering kernel of the Causal Time
 Protocol (CTP/IP). The canonical physics, Guardian Gates, and Git hook enforcement
 are freely available for inspection, research, education, and non-commercial use.
 
-Commercial deployment of CTP/IP, including but not limited to operating the LUX
+Commercial deployment of CTP/IP, including but not limited to operating the Lux
 Runtime, integrating the seal pipeline into products or services, issuing ZK-TSL
 certificates, collecting fees via the CVF engine, or offering DGENCY certification,
 requires a commercial license from Design Ledger PTY LTD.
